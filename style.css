@@ -1,0 +1,64 @@
+body {
+    font-size:20px;
+    font-family: 'Montserrat';
+    color:navy;
+    padding:0px;
+    margin:0px;
+    line-height: 1.6;
+    background-color:cornsilk;
+    text-align: center;
+}
+nav {
+    background-color: aliceblue;
+    color: black;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    padding: 10px;
+    box-shadow:  blue;
+}
+.logo img{
+    height: 50px;
+    transition:transform 0.3s;
+}
+.logo img:hover{
+    transform: scale(1.1);
+}
+nav ul{
+    display:flex;
+}
+nav ul li{
+    color:brown;
+    margin:2px;
+    margin-left: 25px;
+}
+.hero h1{
+    font-size: 3px;
+    margin-bottom: 10px;
+    text-align:center;
+}
+h1{
+    text-align: center;
+}
+.hero{
+    background-color:rgb(114, 113, 202);
+    padding: 50px 20px;
+}
+.containers{
+    display: flex;
+    justify-content: center;
+    margin-top: 15px;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+.skill{
+    background-color: rgb(236, 148, 218);
+    border: 1px;
+    border-radius: 20px;
+    font-size: 20px;
+    padding:5px 15px;
+}
+section{
+    padding: 40px 10%;
+}
